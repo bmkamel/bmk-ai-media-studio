@@ -88,5 +88,65 @@
     "id": "activepieces",
     "url": "https://github.com/activepieces/activepieces.git",
     "profile": "service"
+  },
+  {
+    "id": "comfyui-workflows",
+    "url": "https://github.com/Comfy-Org/workflows.git",
+    "profile": "gpu"
+  },
+  {
+    "id": "flux",
+    "url": "https://github.com/black-forest-labs/flux.git",
+    "profile": "gpu"
+  },
+  {
+    "id": "sadtalker",
+    "url": "https://github.com/OpenTalker/SadTalker.git",
+    "profile": "gpu"
+  },
+  {
+    "id": "ip-adapter",
+    "url": "https://github.com/tencent-ailab/IP-Adapter.git",
+    "profile": "gpu"
+  },
+  {
+    "id": "controlnet",
+    "url": "https://github.com/lllyasviel/ControlNet.git",
+    "profile": "gpu"
+  },
+  {
+    "id": "piper",
+    "url": "https://github.com/OHF-Voice/piper1-gpl.git",
+    "profile": "cpu"
+  },
+  {
+    "id": "audacity",
+    "url": "https://github.com/audacity/audacity.git",
+    "profile": "cpu"
+  },
+  {
+    "id": "kdenlive",
+    "url": "https://github.com/KDE/kdenlive.git",
+    "profile": "cpu"
+  },
+  {
+    "id": "blender",
+    "url": "https://github.com/blender/blender.git",
+    "profile": "cpu"
+  },
+  {
+    "id": "opentimelineio",
+    "url": "https://github.com/AcademySoftwareFoundation/OpenTimelineIO.git",
+    "profile": "cpu"
+  },
+  {
+    "id": "scrcpy",
+    "url": "https://github.com/Genymobile/scrcpy.git",
+    "profile": "service"
+  },
+  {
+    "id": "playwright",
+    "url": "https://github.com/microsoft/playwright.git",
+    "profile": "service"
   }
 ]
