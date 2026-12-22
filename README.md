@@ -35,6 +35,10 @@ Repository initialized. Integrations, GPU infrastructure, CI, and end-to-end pro
 ## العربية
 استوديو مستقل لإنتاج الفيديوهات والمسلسلات الأصلية وإدارة المحتوى الرقمي. الأولوية لإثبات إنتاج فيديو حقيقي ثم ثلاث حلقات متناسقة، قبل تفعيل النشر المجدول والتوسع. لا اعتماد على BADP ولا إنفاق دون موافقة.
 
+## Google Cloud GPU pilot
+
+A gated, one-hour Compute Engine GPU pilot is prepared under [deployment/gcp](deployment/gcp/README.md). It does not create resources until explicitly run from an authenticated Cloud Shell with a project ID and confirmation; no cloud resource has been launched from this repository.
+
 ## Docker
 
 The current Docker setup packages the FFmpeg smoke renderer and upstream checkout utility; it does not run the AI models or publishing/Android applications. See [Docker setup](docs/DOCKER.md).
