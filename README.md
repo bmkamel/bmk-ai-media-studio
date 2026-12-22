@@ -35,6 +35,10 @@ Repository initialized. Integrations, GPU infrastructure, CI, and end-to-end pro
 ## العربية
 استوديو مستقل لإنتاج الفيديوهات والمسلسلات الأصلية وإدارة المحتوى الرقمي. الأولوية لإثبات إنتاج فيديو حقيقي ثم ثلاث حلقات متناسقة، قبل تفعيل النشر المجدول والتوسع. لا اعتماد على BADP ولا إنفاق دون موافقة.
 
+## Docker
+
+The current Docker setup packages the FFmpeg smoke renderer and upstream checkout utility; it does not run the AI models or publishing/Android applications. See [Docker setup](docs/DOCKER.md).
+
 ## Bootstrap and evidence
 - [Full upstream registry (29 requested projects + Activepieces)](config/upstreams.json)
 - [Installation and deployment guide](docs/INSTALL.md)
