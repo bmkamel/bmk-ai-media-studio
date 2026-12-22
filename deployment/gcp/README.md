@@ -14,7 +14,7 @@ A small, time-limited GPU VM is enough to validate installation and render one s
 2. Confirm an acceptable spend ceiling for a single one-hour pilot. Google's budgets and alerts are notifications, not a hard spending stop.
 3. In Cloud Shell, select the intended project with `gcloud config set project PROJECT_ID`.
 4. Verify the GPU quota and G2 availability in `me-central2-a` or `me-central2-c`. Google lists both zones for G2/L4, but availability and quota increases are not guaranteed.
-5. Review the launch script and the displayed estimate. Run only if the displayed estimate is acceptable.
+5. Check the configuration in the Google Cloud Pricing Calculator (region, G2 VM, boot disk and one hour of use). The launch script does not calculate or display a price. Continue only if the estimate shown in the calculator is acceptable.
 
 ## Launch
 
