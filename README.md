@@ -34,3 +34,12 @@ Repository initialized. Integrations, GPU infrastructure, CI, and end-to-end pro
 
 ## العربية
 استوديو مستقل لإنتاج الفيديوهات والمسلسلات الأصلية وإدارة المحتوى الرقمي. الأولوية لإثبات إنتاج فيديو حقيقي ثم ثلاث حلقات متناسقة، قبل تفعيل النشر المجدول والتوسع. لا اعتماد على BADP ولا إنفاق دون موافقة.
+
+## Bootstrap and evidence
+- [Full upstream registry (29 requested projects + Activepieces)](config/upstreams.json)
+- [Installation and deployment guide](docs/INSTALL.md)
+- [Local FFmpeg smoke evidence](docs/local-smoke-evidence.json)
+- [Verified initial source checkout](docs/upstream-checkout-evidence.json)
+- [GitHub Actions](https://github.com/bmkamel/bmk-ai-media-studio/actions)
+
+FFmpeg rendering passed locally and in CI. Initial 18 source checkouts passed on an ephemeral runner. An expanded registry has been submitted for a new run. Source checkout is not runtime deployment or model inference.
