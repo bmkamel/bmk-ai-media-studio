@@ -1,11 +1,12 @@
 # خطوة بينا — Production brief
-10 episodes, ~40 seconds each, 9:16. Original fictional Egyptian romantic microdrama; Arabic Egyptian dialogue with accurate English subtitles in the later export. No guaranteed viral reach or employment promise.
+10 episodes, 5–10 minutes each, 9:16. Original fictional Egyptian romantic microdrama; Arabic Egyptian dialogue with accurate English subtitles in the later export. No guaranteed viral reach or employment promise.
 
 ## Shot design
-- 0–3s hook: open directly on an emotional conflict, reaction, or line.
-- 3–28s: 4–5 short shots; each advances a decision or reveals new information.
-- 28–38s: emotional reversal or cliffhanger (resolution in episode 10).
-- Final short title/episode number; no long intros. Disclose fictional promotional nature in caption/end card.
+- Open directly on the previous episode's final moment (except episode 1).
+- Let conversations, pauses, work routines and consequences play at believable length; avoid artificially rapid cutting or compressed career progress.
+- Each episode advances one relationship or career decision, then ends at a consequential but earned turn.
+- Preserve plot continuity and facts from episode to episode; episode 10 resolves the season without promising outcomes viewers will receive.
+- Disclose fictional/composite promotional nature in caption/end card; product mentions remain in-story and must be accurate.
 - Portrait 1080x1920 target, cinematic natural light, real physical movement, restrained Egyptian acting. Keep faces and captions away from interface overlays.
 - Record consistent character identity and wardrobe in a character reference sheet; retain approved reference images, seeds, model and workflow hashes per shot. Avoid turning a character reference into a claim of real identity.
 - Actual reference-based visual generation (ComfyUI with image conditioning); generate short shots, then assemble. The LTX free demo is only a trial backend.
@@ -22,4 +23,4 @@
 7. Test first episode before generating remaining nine; maintain an episode continuity log. Measure retention, completion and next-episode conversion only with actual analytics.
 
 ## Current evidence
-Free LTX-2.3 community demo was paused. Official LTX-2.5 trial returned an error, then explicitly reported a free ZeroGPU quota limit: 120s requested vs 48s left, retry timer displayed. No usable scene generated. No paid credits used. The production manifest is written; no generated video is claimed. GPU inference / actual voice generation and lip sync remain to be tested.
+Free LTX-2.3 community demo was paused. Official LTX-2.5 trial returned an error, then explicitly reported a free ZeroGPU quota limit: 120s requested vs 48s left, retry timer displayed. No usable scene generated. No paid credits used. The production manifest has been expanded to ten continuous 5–10 minute episodes with a composite-fiction disclaimer; no generated video is claimed. GPU inference / actual voice generation and lip sync remain to be tested.
