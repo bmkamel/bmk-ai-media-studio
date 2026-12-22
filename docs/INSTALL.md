@@ -2,6 +2,9 @@
 
 Public source repository; no secret values or generated private footage belong here.
 
+## Docker
+See [Docker setup](DOCKER.md) for the Compose commands for the CPU smoke renderer and source checkout.
+
 ## CPU smoke (Linux)
 Install Python 3.10+ and FFmpeg (with ffprobe and libx264) from the OS package manager. Run:
 ```sh
