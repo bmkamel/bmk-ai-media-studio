@@ -3,7 +3,7 @@ import argparse, concurrent.futures, json, os, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 def run(cmd):
-    return subprocess.run(cmd, text=True, capture_output=True, check=True, timeout=180,
+    return subprocess.run(cmd, text=True, capture_output=True, check=True, timeout=900,
                           env={**os.environ, "GIT_TERMINAL_PROMPT":"0"}).stdout.strip()
 def fetch(entry, dest):
     name, url = entry["id"], entry["url"]
@@ -19,7 +19,7 @@ def fetch(entry, dest):
         record.update(status="source_checked_out", revision=run(["git","-C",str(target),"rev-parse","HEAD"]),
                       licenses=[p.name for p in target.iterdir() if p.name.lower().startswith(("license","copying"))])
     except (subprocess.SubprocessError, ValueError, OSError) as exc:
-        record.update(status="failed", detail=str(exc)[:500])
+        record.update(status="failed", detail=str(exc) or type(exc).__name__)
     return record
 def main():
     p=argparse.ArgumentParser()
